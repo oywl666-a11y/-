@@ -1,6 +1,6 @@
 const base = self.registration.scope;
 const prefix = 'board-toolbox:' + base + ':';
-const name = prefix + '267a4a64b2ed3dac';
+const name = prefix + '7720ccf8f52c81a9';
 const page = base + 'index.html';
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const response = await fetch(page,{cache:'reload'});
